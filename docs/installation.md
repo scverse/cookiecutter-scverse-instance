@@ -1,6 +1,6 @@
 # Installation
 
-cookiecutter-scverse-instance needs Python 3.12 or newer.
+cookiecutter-scverse-instance needs Python {{ requires_python }}.
 We recommend [uv][], which installs Python for you and keeps each project’s dependencies in their own virtual environment.
 
 <!--
