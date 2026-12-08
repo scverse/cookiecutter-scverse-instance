@@ -19,7 +19,7 @@ repos:
         groups: [format]
       - id: panache-lint
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.3
+    rev: v2.31.4
     hooks:
       - id: pyproject-fmt
         groups: [format]
