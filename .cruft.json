@@ -1,6 +1,6 @@
 {
   "template": "/home/runner/work/cookiecutter-scverse/cookiecutter-scverse",
-  "commit": "ae4e5bf8fa044b4f64fc589250ff689dbec585d4",
+  "commit": "08eba27b158d727560859684edf35e48e01fbe49",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -41,8 +41,9 @@
         "trim_blocks": true
       },
       "_template": "/home/runner/work/cookiecutter-scverse/cookiecutter-scverse",
-      "_commit": "ae4e5bf8fa044b4f64fc589250ff689dbec585d4"
+      "_commit": "08eba27b158d727560859684edf35e48e01fbe49"
     }
   },
-  "directory": null
+  "directory": null,
+  "accept_hooks": true
 }
